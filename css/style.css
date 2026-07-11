@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-custom {
+    background-color: #212529;
+    padding: 15px 40px;
+}
+
+.navbar-custom .brand {
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar-custom .nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar-custom .nav-links a {
+    color: #f4f6f8;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar-custom .nav-links a:hover {
+    color: #ffc107;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+    background-image: url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.site-header h1 {
+    font-size: 48px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.site-header p {
+    font-size: 18px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+/* ---------- Products ---------- */
+.products-wrap {
+    padding: 40px;
+}
+
+.product-price {
+    font-weight: bold;
+    color: #198754;
+}
+
+/* ---------- Forms ---------- */
+.form-wrap {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.error-msg {
+    color: #dc3545;
+    font-size: 14px;
+}
+
+.success-msg {
+    color: #198754;
+    font-weight: bold;
+}
